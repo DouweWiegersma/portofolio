@@ -31,10 +31,10 @@ export const profile = {
   email: "douwewiegersma17@hotmail.nl",
   initials: "DW",
   intro:
-    "Op 10 december 2025 heb ik de opleiding webdeveloper gevolgd aan de Novi Hogeschool. In augustus 2026 heb ik daar de opleiding backend developer behaald.",
+    "In 2025 heb ik de opleiding webdeveloper behaald aan de Novi Hogeschool. In 2026 heb ik daar de opleiding backend developer behaald.",
   about: [
-    "Ik ben Douwe Wiegersma, full stack developer uit Rinsumageast. Op 15 juni 2012 rondde ik de mavo af bij De Saad, en op 26 juni 2014 het middelbaar beroepsonderwijs aan het Nordwin College. Daarna ben ik bij ons thuis op de boerderij gaan werken. We hebben daar een melkveebedrijf.",
-    "Ik wilde graag iets anders doen en heb daarom twee bootcamps gevolgd bij de Novi Hogeschool in Utrecht. Op 10 december 2025 rondde ik daar de opleiding webdeveloper af, en in augustus 2026 de opleiding backend developer.",
+    "Ik ben Douwe Wiegersma, full stack developer uit Rinsumageast. In 2012 rondde ik de mavo af bij De Saad, en in 2014 het middelbaar beroepsonderwijs aan het Nordwin College. Daarna ben ik bij ons thuis op de boerderij gaan werken. We hebben daar een melkveebedrijf.",
+    "Ik wilde graag iets anders doen en heb daarom twee bootcamps behaald bij de Novi Hogeschool in Utrecht. In 2025 rondde ik daar de opleiding webdeveloper af, en in 2026 de opleiding backend developer.",
     "Daar wil ik nu graag mee verder. Mijn voorkeur gaat uit naar de backend, omdat ik dat iets interessanter vind dan de frontend. Een mooie interface maken vind ik ook zeker leuk om te doen.",
   ],
 };
