@@ -46,10 +46,15 @@ export const skills = [
   { name: "Tailwind", group: "Frontend", logo: "/skills/tailwind.svg" },
   { name: "React", group: "Frontend", logo: "/skills/react.svg" },
   { name: "Figma", group: "Ontwerp", logo: "/skills/figma.svg" },
+  { name: "Visual Paradigm", group: "Ontwerp", logo: "/skills/visualparadigm.svg" },
   { name: "Java", group: "Backend", logo: "/skills/java.svg" },
   { name: "Spring Boot", group: "Backend", logo: "/skills/spring.svg" },
-  { name: "SQL", group: "Backend", logo: "/skills/sql.svg" },
-  { name: "PostgreSQL", group: "Backend", logo: "/skills/postgresql.svg" },
+  { name: "SQL", group: "Database", logo: "/skills/sql.svg" },
+  { name: "PostgreSQL", group: "Database", logo: "/skills/postgresql.svg" },
+  { name: "Git", group: "Tools", logo: "/skills/git.svg" },
+  { name: "GitHub", group: "Tools", logo: "/skills/github.svg" },
+  { name: "Postman", group: "Tools", logo: "/skills/postman.svg" },
+  { name: "IntelliJ IDEA", group: "Tools", logo: "/skills/intellij.svg?v=2" },
   { name: "Cursor AI", group: "Tools", logo: "/skills/cursor.svg" },
 ];
 
